@@ -11,33 +11,32 @@ kernelspec:
 
 By estimating the **Myelin Water Fraction (MWF)** voxel by voxel across an imaging slice, we obtain a quantitative **MWF map**. In this section, you will learn how to:
 
-- Interpret real *in vivo* MWF maps reconstructed from multi-echo spin-echo MRI data.
+- Interpret a real *in vivo* **spinal cord MWF map** reconstructed from multi-echo spin-echo MRI data in qMRLab.
 - Distinguish qualitative $T_2$-weighted contrast from quantitative MWF maps.
-- Identify key brain anatomical structures based on their typical MWF values and recognize focal demyelinating lesions.
+- Recognize the anatomical signature of white matter tracts, gray matter, and focal demyelinating lesions.
 
 ---
 
-## Real *in vivo* Brain MRI Example (qMRLab Dataset)
+## Real *in vivo* Spinal Cord MRI Example (qMRLab Dataset)
 
-To see what a quantitative MWF map looks like in practice, the interactive visualization below displays **real *in vivo* human brain MRI data downloaded directly from the official [qMRLab](https://qmrlab.org/) example dataset** (`mwf` model).
+To see what a quantitative MWF map looks like in practice, the figure below displays **real *in vivo* human spinal cord MRI data downloaded from the official [qMRLab](https://qmrlab.org/) example dataset** (`mwf` model).
 
-This dataset consists of a multi-echo $T_2$ (CPMG) acquisition fitted voxel by voxel in MATLAB using qMRLab's multi-exponential $T_2$ (`mwf`) model:
+This multi-echo spin-echo (CPMG) acquisition was fitted voxel by voxel in MATLAB using qMRLab's multi-exponential $T_2$ model:
 
-- **Left — First Spin-Echo Image ($TE_1$):** Shows standard anatomical contrast where boundaries between brain tissue and cerebrospinal fluid (CSF) are visible, but myelin content cannot be directly quantified.
-- **Right — Quantitative MWF Map (%):** Isolates the short-$T_2$ myelin water fraction in each voxel. Hover over the brain slice to inspect real *in vivo* MWF values across different anatomical regions:
-  - **Highly myelinated white matter tracts ($MWF \approx 15\text{–}25\%$):** Dense fiber bundles such as the **corpus callosum** (genu and splenium) and **internal capsules** stand out with the highest values.
-  - **Subcortical white matter ($MWF \approx 10\text{–}15\%$):** Displays intermediate-to-high myelin water fraction.
-  - **Cortical and deep gray matter ($MWF \approx 3\text{–}6\%$):** Contains much lower myelin density, appearing darker on the map.
-  - **Cerebrospinal fluid (CSF, $MWF \approx 0\%$):** Ventricles contain free water with no myelin-trapped compartment.
+- **Left — First Spin-Echo Image ($TE_1$):** Shows standard anatomical contrast where the surrounding cerebrospinal fluid (CSF) appears bright and the central gray matter appears slightly brighter than the surrounding white matter.
+- **Right — Quantitative MWF Map ($0\text{–}50\%$):** Isolates the short-$T_2$ myelin water fraction in each voxel, clearly delineating the spinal cord's internal anatomy:
+  - **Surrounding white matter columns ($MWF \approx 20\text{–}40\%$):** The dorsal, lateral, and ventral white matter tracts are densely myelinated and appear bright yellow-white.
+  - **Central butterfly-shaped gray matter ($MWF \approx 5\text{–}15\%$):** The characteristic H-shaped gray matter horns contain far less myelin and stand out in dark red.
+  - **Cerebrospinal fluid ring ($MWF \approx 0\%$):** The subarachnoid CSF surrounding the cord consists of free water with no myelin-trapped compartment, appearing completely black.
 
 :::{include} notebooks/mwf_real_qmrlab.ipynb
 :::
 
 ---
 
-## Interactive Simulation: Healthy vs. Demyelinated Brain Slice
+## Interactive Simulation: Healthy vs. Demyelinated Tissue Map
 
-While the real qMRLab dataset above illustrates a healthy brain, simulations help us visualize how pathology alters these maps. Use the buttons above the figure below to switch between a **healthy brain model** and a brain containing a **focal demyelinating lesion** in the left periventricular white matter:
+While the real qMRLab dataset above illustrates a healthy spinal cord slice, simulations help us visualize how pathology alters both images simultaneously. Use the buttons above the figure below to switch between a **healthy model** and a **focal demyelinating lesion** (such as an MS plaque):
 
 :::{include} notebooks/mwf_maps.ipynb
 :::
@@ -46,15 +45,15 @@ While the real qMRLab dataset above illustrates a healthy brain, simulations hel
 
 ## Guided Interpretation Exercise
 
-Compare the maps in the visualizations above:
+Compare the two maps in the visualizations above:
 
-1. **Why do the ventricles appear bright on $T_2$-weighted images but completely dark ($0\%$) on quantitative MWF maps?**
-2. **In the simulated brain slice, switch to "Demyelinating Lesion (MS)" and hover over the lesion in the upper-left white matter. How do the $T_2$-weighted signal and the MWF behave?**
+1. **In the real spinal cord dataset (Section 1), why does the central H-shaped butterfly appear dark red on the MWF map while the surrounding ring of CSF is completely black ($0\%$)?**
+2. **In the interactive simulation (Section 2), switch between "Healthy White Matter" and "Demyelinating Lesion (MS)". How do both the $T_2$-weighted image (left) and the MWF map (right) change inside the lesion?**
 
 ::::{dropdown} Show solutions
 :color: success
 :icon: check-circle
 
-1. **Opposite contrast mechanisms:** Cerebrospinal fluid (CSF) has a very long $T_2$ ($>1000\text{ ms}$), so it retains high signal on $T_2$-weighted images (bright). However, it contains no water trapped in myelin bilayers ($A_{MW} = 0$), resulting in $MWF = 0\%$ (dark).
-2. **Hyperintense in $T_2$-w, hypointense in MWF:** Inflammation and edema increase free water content, elevating the $T_2$-weighted signal. Simultaneously, myelin loss reduces the short-$T_2$ myelin water fraction from $\sim 15\%$ down to $\sim 3.5\%$.
+1. **Gray matter vs. pure free water:** The central H-shaped region is spinal gray matter, which contains neuronal cell bodies and a small amount of myelinated fibers ($MWF \approx 5\text{–}15\%$, dark red). In contrast, the outer ring is pure cerebrospinal fluid (CSF) with no myelin bilayers at all ($MWF = 0\%$, black), even though CSF is very bright on the $T_2$-weighted image.
+2. **Opposite contrast changes in both maps:** When switching to the demyelinating lesion, the lesion becomes **brighter (hyperintense)** on the $T_2$-weighted image due to edema and increased free water, while simultaneously becoming **darker (hypointense)** on the quantitative MWF map due to localized myelin loss.
 ::::
