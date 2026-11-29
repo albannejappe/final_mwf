@@ -41,6 +41,15 @@ where:
 
 ## Myelin Water Fraction (MWF) Definition
 
+### What is myelin and why quantify it?
+
+**Myelin** is a lipid-rich, multi-layered membrane wrapped around axons in the central nervous system (both the **brain** and the **spinal cord**). It acts as an electrical insulator that enables fast, saltatory conduction of nerve impulses and provides crucial metabolic support to axons.
+
+Quantifying myelin content *in vivo* is essential for:
+- **Diagnosing and monitoring demyelinating diseases:** In conditions such as **multiple sclerosis (MS)** or spinal cord injury, autoimmune or mechanical damage strips away the myelin sheath (demyelination), slowing or blocking neural transmission.
+- **Tracking neurodevelopment and aging:** Myelin maturation during early development and gradual breakdown during aging or neurodegenerative disorders directly impact cognitive and motor functions.
+- **Evaluating remyelination therapies:** Quantitative biomarkers like MWF allow researchers to test whether new treatments successfully promote myelin repair over time.
+
 The **Myelin Water Fraction (MWF)** is defined as the fraction of the initial MRI signal originating from myelin-associated water:
 
 $$
