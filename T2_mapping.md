@@ -24,7 +24,7 @@ While a **mono-exponential model** ($S(TE) = S_0 e^{-TE/T_2}$) assumes a single 
 
 ---
 
-## 1. Bi-Exponential Model for Myelin Water Imaging
+## Bi-Exponential Model for Myelin Water Imaging
 
 To study myelination in white matter, the multi-exponential signal is commonly simplified into two main water compartments (neglecting free cerebrospinal fluid, $T_2 > 1000\text{ ms}$):
 
@@ -39,7 +39,7 @@ where:
 
 ---
 
-## 2. Myelin Water Fraction (MWF) Definition
+## Myelin Water Fraction (MWF) Definition
 
 The **Myelin Water Fraction (MWF)** is defined as the fraction of the initial MRI signal originating from myelin-associated water:
 
@@ -57,7 +57,7 @@ In practice, when fitting a continuous $T_2$ distribution using Non-Negative Lea
 
 ---
 
-## 3. Interactive Modules: Exploring MWF
+## Interactive Modules: Exploring MWF
 
 The following interactive chapters expand on the qMRI mOOC by allowing you to manipulate bi-exponential parameters, inspect spatial MWF maps, and compare healthy versus demyelinated tissue models:
 
