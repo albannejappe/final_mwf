@@ -31,6 +31,32 @@ During **demyelination**:
 | **Normal-appearing WM (MS)** | $12\text{–}16\%$ | $\approx 20\text{ ms}$ | $80\text{–}90\text{ ms}$ | Subtle diffuse myelin loss |
 | **Acute / chronic MS lesion** | $2\text{–}8\%$ | $\approx 20\text{ ms}$ | $95\text{–}130\text{ ms}$ | Severe demyelination + edema |
 
+### Why does $T_{2,IEW}$ increase in diseased tissue?
+
+In addition to reducing the Myelin Water Fraction ($MWF$), neurological pathology typically shifts the intra- and extracellular water relaxation time ($T_{2,IEW}$) toward longer values (for example, from $\approx 80\text{ ms}$ in healthy white matter up to $95\text{–}130\text{ ms}$ in active or chronic lesions). Three main microstructural mechanisms explain this prolongation:
+
+- **Vasogenic edema and inflammation:** Breakdown of the blood–brain barrier during active demyelination leads to fluid accumulation in the tissue. Because free water molecules tumble much more rapidly and experience fewer macromolecular interactions than bound water, their transverse relaxation time ($T_2$) is significantly longer.
+- **Expansion of the extracellular space (axonal loss and tissue rarefaction):** When myelin sheaths and axons degenerate, the tightly packed white matter architecture becomes looser. Water protons diffuse in larger, less restricted extracellular spaces with fewer membrane surfaces to accelerate relaxation, further increasing $T_{2,IEW}$.
+- **Glial proliferation (gliosis):** In chronic lesions, damaged axons are partially replaced by reactive astrocytes and scar tissue with higher water content and lower macromolecular density than intact myelin, maintaining an elevated $T_{2,IEW}$.
+
+---
+
+## Clinical Example: Multiple Sclerosis (MS) Lesions *in vivo*
+
+The figure below illustrates a real *in vivo* brain MRI scan from a patient with **multiple sclerosis (MS)**, with focal white matter lesions circled in red:
+
+:::{figure} images/ms_circles.png
+:name: fig-ms-lesions
+:width: 85%
+:align: center
+
+**Real *in vivo* brain MRI in Multiple Sclerosis (MS):** Focal demyelinating white matter lesions (circled in red) exhibit both severe myelin loss (markedly reduced MWF) and increased free water/edema (prolonged $T_{2,IEW}$), creating strong contrast relative to surrounding normal-appearing white matter.
+:::
+
+Inside the lesions highlighted in red:
+- **Loss of myelin bilayers** drastically lowers the local **MWF**, making the plaques appear as dark, hypointense regions on quantitative MWF maps.
+- **Accompanying edema and axonal loss** simultaneously prolong **$T_{2,IEW}$**, which drives the hyperintense appearance of these plaques on conventional $T_2$-weighted and FLAIR images—and explains why the diseased signal curve remains elevated at late echo times ($TE > 120\text{ ms}$) in the simulation below.
+
 ---
 
 ## Interactive simulation
