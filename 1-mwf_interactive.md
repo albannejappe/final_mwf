@@ -41,7 +41,7 @@ Direct imaging of myelin itself is challenging due to its very short _T_{sub}`2`
 
 **Myelin** is a specialized, lipid-rich sheath formed by oligodendrocytes in the central nervous system (brain and spinal cord). Rather than a single solid coat, it consists of multiple concentric phospholipid bilayers tightly wrapped around the axon—much like electrical insulation around a copper wire[cite: 11, 12].
 
-:::{figure} images/myelin_demyelination_basis.jpg
+:::{figure} images/myelin_demyelination_basis.jpeg
 :name: fig-myelin-microstructure
 :width: 95%
 :align: center
@@ -100,6 +100,13 @@ Use the sliders below to vary **MWF**, **$T_{2,MW}$**, and **$T_{2,IEW}$**, and 
 
 :::{include} notebooks/mwf_interactive.ipynb
 :::
+
+### Why are very short echo times ($TE$) essential for MWF imaging?
+
+Look at the orange sampling points (**acquired echoes**, typically spaced every $\Delta TE = 10\text{ ms}$ starting at $TE_1 = 10\text{ ms}$) in the figure above:
+
+- **Rapid decay within the shaded window ($TE < 40\text{ ms}$):** Because myelin water has a very short relaxation time ($T_{2,MW} \approx 10\text{–}20\text{ ms}$), its signal drops by more than $85\%$ within the first $40\text{ ms}$. Only the **first 3 to 4 acquired echoes** ($TE = 10, 20, 30, 40\text{ ms}$) capture meaningful myelin water signal.
+- **Complete loss of MWF information at longer $TE$:** Beyond $TE \approx 60\text{–}80\text{ ms}$, the myelin water contribution drops below $1\%$—meaning the measured signal comes almost exclusively from intra-/extracellular water ($IEW$). If an MRI sequence starts with a long first echo (e.g., $TE_1 = 50\text{ ms}$) or uses large echo spacing, the fast-decaying myelin water component has already vanished before the first measurement, making MWF estimation impossible.
 
 ---
 
