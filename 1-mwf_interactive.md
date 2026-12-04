@@ -41,7 +41,7 @@ Direct imaging of myelin itself is challenging due to its very short _T_{sub}`2`
 
 **Myelin** is a specialized, lipid-rich sheath formed by oligodendrocytes in the central nervous system (brain and spinal cord). Rather than a single solid coat, it consists of multiple concentric phospholipid bilayers tightly wrapped around the axon—much like electrical insulation around a copper wire.
 
-:::{figure} images/myelin_demyelination_basis.jpg
+:::{figure} images/myelin_demyelination_basis.jpeg
 :name: fig-myelin-microstructure
 :width: 95%
 :align: center
