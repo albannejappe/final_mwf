@@ -39,24 +39,23 @@ Direct imaging of myelin itself is challenging due to its very short _T_{sub}`2`
 
 ## Microstructural Basis of Myelin and Demyelination
 
-**Myelin** is a specialized, lipid-rich sheath formed by oligodendrocytes in the central nervous system (brain and spinal cord). Rather than a single solid coat, it consists of multiple concentric phospholipid bilayers tightly wrapped around the axon—much like electrical insulation around a copper wire[cite: 11, 12].
+**Myelin** is a specialized, lipid-rich sheath formed by oligodendrocytes in the central nervous system (brain and spinal cord). Rather than a single solid coat, it consists of multiple concentric phospholipid bilayers tightly wrapped around the axon—much like electrical insulation around a copper wire.
 
-:::{figure} images/myelin_demyelination_basis.jpeg
+:::{figure} images/myelin_demyelination_basis.jpg
 :name: fig-myelin-microstructure
 :width: 95%
 :align: center
 
-**Microstructural comparison between a healthy myelinated axon (left) and a demyelinated axon (right)[cite: 12].** In healthy white matter, concentric lipid bilayers trap thin layers of water (*myelin water*, short $T_2 < 40\text{ ms}$) and enable rapid saltatory conduction along the nodes of Ranvier[cite: 11, 12]. Demyelination strips away these lipid layers, reducing the trapped myelin water fraction (lower MWF) and causing electrical current leakage that slows or blocks nerve impulse propagation[cite: 12].
+**Microstructural comparison between a healthy myelinated axon (left) and a demyelinated axon (right).** In healthy white matter, concentric lipid bilayers trap thin layers of water (*myelin water*, short $T_2 < 40\text{ ms}$) and enable rapid saltatory conduction along the nodes of Ranvier. Demyelination strips away these lipid layers, reducing the trapped myelin water fraction (lower MWF) and causing electrical current leakage that slows or blocks nerve impulse propagation.
 :::
 
 ### Why does myelin layer thickness matter for MRI and nerve conduction?
 
 1. **Origin of the Myelin Water Fraction (MWF) signal:**
-   In a **healthy axon** (left), water molecules are physically trapped within the narrow hydrophilic spaces between the tightly packed lipid bilayers[cite: 11, 12]. Because their mobility is restricted by the surrounding membranes, these water protons relax very quickly ($T_{2,MW} < 40\text{ ms}$)[cite: 12]. When tissue becomes **demyelinated** (right)—as seen in multiple sclerosis or nerve injury—these concentric layers degrade and peel away, leaving fewer bilayers to trap water and directly lowering the measured **MWF**[cite: 12].
+   In a **healthy axon** (left), water molecules are physically trapped within the narrow hydrophilic spaces between the tightly packed lipid bilayers. Because their mobility is restricted by the surrounding membranes, these water protons relax very quickly ($T_{2,MW} < 40\text{ ms}$). When tissue becomes **demyelinated** (right)—as seen in multiple sclerosis or nerve injury—these concentric layers degrade and peel away, leaving fewer bilayers to trap water and directly lowering the measured **MWF**.
 
 2. **Impact on electrical signal propagation:**
-   Intact myelin sheaths prevent electrical current from leaking across the axonal membrane, forcing action potentials to "jump" rapidly from one node of Ranvier to the next (**saltatory conduction**, reaching speeds of $50\text{–}120\text{ m/s}$)[cite: 12]. When myelin layers are lost, electrical current leaks out of the exposed axon, dramatically slowing nerve conduction ($< 2\text{ m/s}$) or blocking signal transmission altogether—which leads to neurological symptoms such as sensory loss, weakness, or visual impairment[cite: 12].
-
+   Intact myelin sheaths prevent electrical current from leaking across the axonal membrane, forcing action potentials to "jump" rapidly from one node of Ranvier to the next (**saltatory conduction**, reaching speeds of $50\text{–}120\text{ m/s}$). When myelin layers are lost, electrical current leaks out of the exposed axon, dramatically slowing nerve conduction ($< 2\text{ m/s}$) or blocking signal transmission altogether—which leads to neurological symptoms such as sensory loss, weakness, or visual impairment.
 ## Bi-exponential signal model
 
 In white matter, the transverse MRI signal can be modeled as the sum of two main water compartments:
