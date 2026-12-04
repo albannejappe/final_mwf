@@ -12,28 +12,29 @@ kernelspec:
 Myelin Water Fraction (MWF) imaging is widely investigated as a quantitative biomarker of myelin integrity in neurological disorders such as **multiple sclerosis (MS)**, leukodystrophies, and spinal cord injury.
 
 In this activity, you will:
-- Compare the multi-exponential $T_2$ decay curves and $T_2$ distributions of healthy white matter versus demyelinated tissue.
-- Understand how myelin loss and accompanying inflammation/edema alter the two water compartments.
+- Understand how demyelination and accompanying edema/inflammation alter both water compartments ($MWF$ and $T_{2,IEW}$).
+- Recognize the signature of focal white matter lesions on *in vivo* brain MRI scans of patients with multiple sclerosis.
+- Isolate the individual and combined effects of myelin loss and $T_{2,IEW}$ prolongation on the multi-exponential $T_2$ decay curve.
 
 ---
 
-## Comparing healthy and pathological white matter
+## Biophysical changes in pathological white matter
 
-In healthy white matter, densely packed myelin sheaths trap a substantial fraction of water ($MWF \approx 15\text{–}20\%$), producing a distinct short-$T_2$ peak ($T_2 < 40\text{ ms}$).
+In healthy white matter, densely packed myelin sheaths trap a substantial fraction of water ($MWF \approx 15\text{–}20\%$), producing a distinct short-$T_2$ component ($T_{2,MW} \approx 20\text{ ms}$) alongside intra- and extracellular water ($T_{2,IEW} \approx 80\text{ ms}$).
 
-During **demyelination**:
-- Breakdown of myelin bilayers reduces the myelin water compartment ($A_{MW}$ decreases), shrinking the short-$T_2$ peak.
-- Accompanying **edema, inflammation, or axonal loss** often expands the intra-/extracellular water space ($A_{IEW}$ increases) and shifts $T_{2,IEW}$ toward longer relaxation times.
+During **demyelinating pathology**:
+- Breakdown of myelin lipid bilayers reduces the myelin water compartment ($MWF$ decreases).
+- Accompanying **edema, inflammation, and axonal loss** expand the intra-/extracellular space and shift $T_{2,IEW}$ toward longer relaxation times.
 
 | Tissue condition | Typical MWF (%) | $T_{2,MW}$ (ms) | $T_{2,IEW}$ (ms) | Primary biophysical mechanism |
 | :--- | :---: | :---: | :---: | :--- |
-| **Healthy white matter** | $15\text{–}20\%$ | $\approx 20\text{ ms}$ | $\approx 80\text{ ms}$ | Intact myelin bilayers |
-| **Normal-appearing WM (MS)** | $12\text{–}16\%$ | $\approx 20\text{ ms}$ | $80\text{–}90\text{ ms}$ | Subtle diffuse myelin loss |
-| **Acute / chronic MS lesion** | $2\text{–}8\%$ | $\approx 20\text{ ms}$ | $95\text{–}130\text{ ms}$ | Severe demyelination + edema |
+| **Healthy white matter** | $15\text{–}20\%$ | $\approx 20\text{ ms}$ | $\approx 80\text{ ms}$ | Intact, tightly packed myelin bilayers |
+| **Normal-appearing WM (MS)** | $12\text{–}16\%$ | $\approx 20\text{ ms}$ | $80\text{–}90\text{ ms}$ | Subtle, diffuse myelin loss |
+| **Acute / chronic MS lesion** | $2\text{–}8\%$ | $\approx 20\text{ ms}$ | $95\text{–}130\text{ ms}$ | Severe demyelination + edema/gliosis |
 
 ### Why does $T_{2,IEW}$ increase in diseased tissue?
 
-In addition to reducing the Myelin Water Fraction ($MWF$), neurological pathology typically shifts the intra- and extracellular water relaxation time ($T_{2,IEW}$) toward longer values (for example, from $\approx 80\text{ ms}$ in healthy white matter up to $95\text{–}130\text{ ms}$ in active or chronic lesions). Three main microstructural mechanisms explain this prolongation:
+In addition to lowering the Myelin Water Fraction ($MWF$), neurological pathology typically shifts the intra- and extracellular water relaxation time ($T_{2,IEW}$) toward longer values (from $\approx 80\text{ ms}$ up to $95\text{–}130\text{ ms}$). Three main microstructural mechanisms explain this prolongation:
 
 - **Vasogenic edema and inflammation:** Breakdown of the blood–brain barrier during active demyelination leads to fluid accumulation in the tissue. Because free water molecules tumble much more rapidly and experience fewer macromolecular interactions than bound water, their transverse relaxation time ($T_2$) is significantly longer.
 - **Expansion of the extracellular space (axonal loss and tissue rarefaction):** When myelin sheaths and axons degenerate, the tightly packed white matter architecture becomes looser. Water protons diffuse in larger, less restricted extracellular spaces with fewer membrane surfaces to accelerate relaxation, further increasing $T_{2,IEW}$.
@@ -53,18 +54,23 @@ The figure below illustrates a real *in vivo* brain MRI scan from a patient with
 **Real *in vivo* brain MRI in Multiple Sclerosis (MS):** Focal demyelinating white matter lesions (circled in red) exhibit both severe myelin loss (markedly reduced MWF) and increased free water/edema (prolonged $T_{2,IEW}$), creating strong contrast relative to surrounding normal-appearing white matter.
 :::
 
-Inside the lesions highlighted in red:
-- **Loss of myelin bilayers** drastically lowers the local **MWF**, making the plaques appear as dark, hypointense regions on quantitative MWF maps.
+Inside the plaques highlighted in red:
+- **Loss of myelin bilayers** drastically lowers the local **MWF**, making the lesions appear as dark, hypointense regions on quantitative MWF maps.
 - **Accompanying edema and axonal loss** simultaneously prolong **$T_{2,IEW}$**, which drives the hyperintense appearance of these plaques on conventional $T_2$-weighted and FLAIR images—and explains why the diseased signal curve remains elevated at late echo times ($TE > 120\text{ ms}$) in the simulation below.
 
 ---
 
-## Interactive simulation
+## Interactive Simulation: Isolating Demyelination vs. Edema
 
-Use the slider below to adjust the **MWF of the demyelinated tissue** (from $2\%$ to $20\%$) while comparing it against a healthy white matter reference ($MWF = 20\%$):
+Use the buttons above the figure below to compare **healthy white matter** ($MWF = 20\%, T_{2,IEW} = 80\text{ ms}$) against three pathological scenarios:
 
-- **Left plot:** Normalized signal decay $S(TE)$ over echo time.
-- **Right plot:** Underlying $T_2$ distribution showing the myelin water peak ($T_2 < 40\text{ ms}$) and the intra-/extracellular water peak ($T_2 > 40\text{ ms}$).
+1. **Healthy WM:** Baseline reference ($MWF = 20\%, T_{2,IEW} = 80\text{ ms}$).
+2. **Pure Demyelination:** Only the myelin water fraction drops ($MWF = 5\%$), while $T_{2,IEW}$ remains unchanged ($80\text{ ms}$).
+3. **Edema Only:** Myelin remains intact ($MWF = 20\%$), but inflammation/edema prolongs $T_{2,IEW}$ to $115\text{ ms}$.
+4. **MS Lesion (Both):** Combined demyelination ($MWF = 5\%$) and prolonged $T_{2,IEW}$ ($115\text{ ms}$), as observed in active MS plaques.
+
+- **Left plot:** Signal decay $S(TE)$ compared against the healthy reference curve, with the **shaded gray area** highlighting the signal difference $\Delta S(TE)$ across echo times.
+- **Right plot:** Stacked bar breakdown comparing the relative proportions of **Myelin Water ($MWF$)** and **Intra-/Extracellular Water ($IEW$)**.
 
 :::{include} notebooks/healthy_demyelinated.ipynb
 :::
@@ -73,19 +79,19 @@ Use the slider below to adjust the **MWF of the demyelinated tissue** (from $2\%
 
 ## Self-assessment exercise
 
-Consider the following questions while exploring the simulation:
+Explore the four scenarios in the interactive figure above and answer the following questions:
 
-1. **Initial signal contribution:** How does a decrease in MWF (from $20\%$ down to $5\%$) affect the area under the short-$T_2$ peak ($T_2 < 40\text{ ms}$) and the initial rapid drop of the signal curve?
-2. **Evolution over echo time ($TE$):** How does the difference between the healthy and demyelinated signal curves evolve from early echo times ($TE < 40\text{ ms}$) to late echo times ($TE > 120\text{ ms}$)?
-3. **Clinical specificity:** Why is MWF more specific to myelin loss than a standard mono-exponential $T_2$ measurement?
+1. **Pure Demyelination vs. Healthy WM:** Select *"2. Pure Demyelination"*. Does the demyelinated signal curve stay **above** or **below** the healthy reference curve across echo times, and why?
+2. **Combined MS Lesion (Crossover effect):** Select *"4. MS Lesion (Both)"*. Why is the diseased signal curve initially **higher** than the healthy curve at early-to-intermediate echo times ($TE \approx 15\text{–}45\text{ ms}$) and remains elevated at late echo times ($TE > 100\text{ ms}$)?
+3. **Clinical specificity:** Why is multi-exponential MWF imaging more specific to myelin loss than a standard mono-exponential $T_2$ measurement?
 
 ::::{dropdown} Show solutions
 :color: success
 :icon: check-circle
 
-1. **Reduced short-$T_2$ peak and flatter initial decay:** Lowering MWF from $20\%$ to $5\%$ shrinks the short-$T_2$ peak by a factor of 4. Because less water undergoes rapid relaxation ($T_{2,MW} = 20\text{ ms}$), the steep initial drop at early echo times ($TE < 40\text{ ms}$) becomes noticeably flatter.
-2. **Crossover between early and late echoes:** At very early echoes ($TE \approx 10\text{–}40\text{ ms}$), the demyelinated curve initially stays slightly higher if $T_{2,IEW}$ is prolonged by edema, or diverges depending on total water content. At late echoes ($TE > 120\text{ ms}$), myelin water has completely decayed in both tissues, so the separation between the two curves is driven solely by the difference in $T_{2,IEW}$ ($80\text{ ms}$ vs. $105\text{ ms}$).
-3. **Separating myelin from water content/edema:** A mono-exponential $T_2$ fit averages all water compartments together and cannot distinguish whether an elevated $T_2$ comes from demyelination or from inflammation/edema. Multi-exponential MWF isolates the short-$T_2$ water trapped within myelin sheaths, providing a more direct indicator of myelin integrity.
+1. **Always above the healthy curve in pure demyelination:** Because total normalized signal at $TE = 0$ is fixed to $1$ ($A_{MW} + A_{IEW} = 1$), reducing $MWF$ from $20\%$ to $5\%$ shifts $15\%$ of the water pool from the fast-decaying compartment ($T_{2,MW} = 20\text{ ms}$) into the slower intra-/extracellular compartment ($T_{2,IEW} = 80\text{ ms}$). As a result, less signal decays rapidly at early echo times, keeping the curve higher than the healthy reference.
+2. **Synergistic elevation from reduced fast decay and prolonged $T_{2,IEW}$:** In an MS lesion, both effects push the normalized decay curve upward relative to healthy white matter: fewer protons decay rapidly in the myelin compartment ($MWF = 5\%$), while the remaining $95\%$ in the intra-/extracellular space decay much more slowly ($T_{2,IEW} = 115\text{ ms}$ instead of $80\text{ ms}$).
+3. **Separating myelin from water content/edema:** Comparing scenarios *"2. Pure Demyelination"* and *"3. Edema Only"* shows that both pathologies elevate the overall $T_2$ signal curve. A mono-exponential $T_2$ fit cannot distinguish whether a longer $T_2$ comes from myelin loss or from edema/inflammation, whereas multi-exponential MWF isolates the short-$T_2$ myelin water fraction specifically.
 ::::
 
 :::{important}
